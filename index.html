@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>键盘绘画师 - Keyboard Artist</title>
+	<link rel="stylesheet" href="/test/style.css">
+</head>
+<body>
+    <div id="canvas" class="canvas">
+        <div class="hint">
+            <h1>🎨 键盘绘画师</h1>
+            <p>开始敲击键盘，创作你的艺术</p>
+            <p class="controls">
+                按 <kbd>ESC</kbd> 清空画布 | 按 <kbd>C</kbd>弹出个人信息 |
+                点击元素渐渐消失并删除            </p>
+        </div>
+        <div id="art-container" class="art-container"></div>
+    </div>
+    
+    <div class="stats">
+        <span>元素数量: <span id="element-count">0</span></span>
+    </div>
+    
+   <script src="/test/script.js"></script>
+</body>
+</html>
